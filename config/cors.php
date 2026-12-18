@@ -7,6 +7,7 @@ return [
 
     'allowed_origins' => [
         'https://eerclearningcenter.com',
+        'https://www.eerclearningcenter.com',
         'http://localhost:3030',
         'http://127.0.0.1:3030',
     ],
